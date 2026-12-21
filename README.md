@@ -56,4 +56,4 @@ install\install.cmd /patch     :: 리스너 + 모드순환 차단 패치(관리�
 - `docs/PATCHING.md` — 선택 패치 절차
 
 ## 라이선스 / 고지
-MIT. Acer 바이너리 미재배포(사용자 본인 파일만 패치). 패치 시 Authenticode 서명 무효화, 서비스 재시작 시 수 초 제어 중단.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Acer 바이너리 미재배포(사용자 본인 파일만 패치). 패치 시 Authenticode 서명 무효화, 서비스 재시작 시 수 초 제어 중단.
